@@ -3056,3 +3056,9 @@ download_time,name,source_format,url,event_uuid,data_type,data_size,threat_level
 2026-12-12T10:27:09.416076,Botvrij.eu,misp,https://www.botvrij.eu/data/feed-osint/89a2355c-9afa-49a1-9bfe-ed729fc6f32a.json,89a2355c-9afa-49a1-9bfe-ed729fc6f32a,json,3,2,2026-12-11T22:20:55
 2026-12-12T10:27:12.857000,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,42179,,
 2026-12-12T10:27:12.913550,Botvrij.eu,misp,https://www.botvrij.eu/data/feed-osint/dd9e2d5f-b09c-459f-91fe-e7be71742a42.json,dd9e2d5f-b09c-459f-91fe-e7be71742a42,json,9,2,2026-12-11T22:27:59
+2026-12-13T08:24:53.000659,IPsum-l4,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt,,text,7957,,
+2026-12-13T08:24:53.032393,IPsum-l5,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt,,text,3308,,
+2026-12-13T08:24:54.111476,abuse.ch-SSL,csv,https://sslbl.abuse.ch/blacklist/sslblacklist.csv,,csv,11413,,
+2026-12-13T08:24:54.652813,mining-pool-block-list,csv,https://raw.githubusercontent.com/vuln000/mining-pool-block-list/refs/heads/main/mining_pools.csv,,csv,5293,,
+2026-12-13T08:24:54.682524,Alienvault-IP-Reputation,csv,https://reputation.alienvault.com/reputation.generic,,csv,609,,
+2026-12-13T08:24:57.990642,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,42069,,
