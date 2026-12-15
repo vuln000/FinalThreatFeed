@@ -3068,3 +3068,10 @@ download_time,name,source_format,url,event_uuid,data_type,data_size,threat_level
 2026-12-14T08:55:43.876038,mining-pool-block-list,csv,https://raw.githubusercontent.com/vuln000/mining-pool-block-list/refs/heads/main/mining_pools.csv,,csv,5293,,
 2026-12-14T08:55:45.025739,abuse.ch-SSL,csv,https://sslbl.abuse.ch/blacklist/sslblacklist.csv,,csv,11413,,
 2026-12-14T08:55:48.107418,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,41979,,
+2026-12-15T14:55:49.818261,IPsum-l5,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt,,text,3146,,
+2026-12-15T14:55:49.903500,IPsum-l4,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt,,text,7748,,
+2026-12-15T14:55:49.969014,Alienvault-IP-Reputation,csv,https://reputation.alienvault.com/reputation.generic,,csv,609,,
+2026-12-15T14:55:50.960758,mining-pool-block-list,csv,https://raw.githubusercontent.com/vuln000/mining-pool-block-list/refs/heads/main/mining_pools.csv,,csv,5293,,
+2026-12-15T14:55:53.165551,abuse.ch-SSL,csv,https://sslbl.abuse.ch/blacklist/sslblacklist.csv,,csv,11413,,
+2026-12-15T14:55:53.245807,Botvrij.eu,misp,https://www.botvrij.eu/data/feed-osint/75a661d6-bd11-43af-b603-1026fa71990d.json,75a661d6-bd11-43af-b603-1026fa71990d,json,18,2,2026-12-15T06:30:06
+2026-12-15T14:55:59.766329,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,41916,,
