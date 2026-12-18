@@ -3093,3 +3093,10 @@ download_time,name,source_format,url,event_uuid,data_type,data_size,threat_level
 2026-12-17T23:26:23.086035,mining-pool-block-list,csv,https://raw.githubusercontent.com/vuln000/mining-pool-block-list/refs/heads/main/mining_pools.csv,,csv,5293,,
 2026-12-17T23:26:23.165737,Alienvault-IP-Reputation,csv,https://reputation.alienvault.com/reputation.generic,,csv,609,,
 2026-12-17T23:26:28.364447,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,41738,,
+2026-12-18T23:26:37.813475,Botvrij.eu,misp,https://www.botvrij.eu/data/feed-osint/f988c1b4-4de0-436b-bca7-e6c0cdd02131.json,f988c1b4-4de0-436b-bca7-e6c0cdd02131,json,10,2,2026-12-18T06:41:15
+2026-12-18T23:26:37.884937,Alienvault-IP-Reputation,csv,https://reputation.alienvault.com/reputation.generic,,csv,609,,
+2026-12-18T23:26:37.945292,IPsum-l4,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt,,text,9821,,
+2026-12-18T23:26:37.963169,IPsum-l5,text,https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt,,text,4232,,
+2026-12-18T23:26:39.419376,abuse.ch-SSL,csv,https://sslbl.abuse.ch/blacklist/sslblacklist.csv,,csv,11413,,
+2026-12-18T23:26:40.064134,mining-pool-block-list,csv,https://raw.githubusercontent.com/vuln000/mining-pool-block-list/refs/heads/main/mining_pools.csv,,csv,5293,,
+2026-12-18T23:26:44.056767,Phishtank,csv,https://data.phishtank.com/data/online-valid.csv,,csv,41669,,
